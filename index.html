@@ -254,6 +254,21 @@ td:first-child{white-space:nowrap;color:var(--acc);font-weight:700;width:6.5em}
    <p>차단기·인버터·단자대·덕트를 3D로 배치하고 auto-arrange로 마무리. 와이어를 선택하면 from-to, 경로, 회로 의미가 한눈에 보입니다.</p>
    <ul><li>선번 · 굵기 · 색상 · 단자를 담은 와이어 목록 자동 생성</li><li>판넬 내부 전선 길이 산출</li><li>회로도 · 결선표와 하나의 데이터로 연결</li></ul></div>
  </div>
+<style>
+.agen{margin-top:clamp(40px,5vw,64px)}
+.agen .no{font:700 13px "IBM Plex Sans KR",sans-serif;color:#7fd3a5;letter-spacing:.06em}
+.agen h3{color:#fff;font-size:clamp(19px,2vw,23px);margin:6px 0 10px}
+.agen p{color:#b9c6d2;margin:0;max-width:56em}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px;margin-top:22px}
+.dgrid a{display:block;background:#fff;border-radius:10px;overflow:hidden;text-decoration:none;border:1px solid #2a3a4a;cursor:zoom-in}
+.dgrid img{width:100%;aspect-ratio:1.414/1;object-fit:contain;display:block;background:#fff}
+.dgrid span{display:block;padding:8px 10px;font-size:13.5px;color:#1b2733;background:#eef2f6}
+</style>
+ <div class="agen"><span class="no">06 · AUTO DRAWING GENERATOR</span><h3>전기도면 자동 생성기</h3>
+  <p>Layout 한 장의 데이터로 1-Wire, 회로도, I/O, TB 결선도, 케이블 하네스, 덕트, 판넬 제작도, BOM까지 표제란을 갖춘 전기도면 세트를 자동으로 생성합니다. 한 라인에 100장이 넘는 도면이 같은 규칙과 번호 체계로 만들어집니다.</p>
+  <div class="dgrid"><a href="img/dwg/panel_bwcc1.jpg" target="_blank" rel="noopener"><img src="img/dwg/panel_bwcc1.jpg" alt="판넬 내부 · 도어 배치" loading="lazy"><span>판넬 내부 · 도어 배치</span></a><a href="img/dwg/panel_mcp01_door.jpg" target="_blank" rel="noopener"><img src="img/dwg/panel_mcp01_door.jpg" alt="메인 판넬 도어 정면 · 측면" loading="lazy"><span>메인 판넬 도어 정면 · 측면</span></a><a href="img/dwg/pwr_main.jpg" target="_blank" rel="noopener"><img src="img/dwg/pwr_main.jpg" alt="전원 회로도" loading="lazy"><span>전원 회로도</span></a><a href="img/dwg/mc_control_1.jpg" target="_blank" rel="noopener"><img src="img/dwg/mc_control_1.jpg" alt="모터 제어 회로" loading="lazy"><span>모터 제어 회로</span></a><a href="img/dwg/ems_safety.jpg" target="_blank" rel="noopener"><img src="img/dwg/ems_safety.jpg" alt="비상정지 안전회로" loading="lazy"><span>비상정지 안전회로</span></a><a href="img/dwg/rio_cclink.jpg" target="_blank" rel="noopener"><img src="img/dwg/rio_cclink.jpg" alt="CC-Link 리모트 I/O" loading="lazy"><span>CC-Link 리모트 I/O</span></a><a href="img/dwg/rio_in_x1320.jpg" target="_blank" rel="noopener"><img src="img/dwg/rio_in_x1320.jpg" alt="입력 회로 (X 번지)" loading="lazy"><span>입력 회로 (X 번지)</span></a><a href="img/dwg/tb01_terminal.jpg" target="_blank" rel="noopener"><img src="img/dwg/tb01_terminal.jpg" alt="TB 단자대 결선도" loading="lazy"><span>TB 단자대 결선도</span></a><a href="img/dwg/rio_tbcable_1.jpg" target="_blank" rel="noopener"><img src="img/dwg/rio_tbcable_1.jpg" alt="단자대 케이블 결선" loading="lazy"><span>단자대 케이블 결선</span></a><a href="img/dwg/harness_rio_1.jpg" target="_blank" rel="noopener"><img src="img/dwg/harness_rio_1.jpg" alt="케이블 하네스 (길이 · 라벨)" loading="lazy"><span>케이블 하네스 (길이 · 라벨)</span></a><a href="img/dwg/harness_f_awg243c_2m.jpg" target="_blank" rel="noopener"><img src="img/dwg/harness_f_awg243c_2m.jpg" alt="현장 케이블 제작 지시" loading="lazy"><span>현장 케이블 제작 지시</span></a><a href="img/dwg/duct_plan.jpg" target="_blank" rel="noopener"><img src="img/dwg/duct_plan.jpg" alt="철덕트 배치도" loading="lazy"><span>철덕트 배치도</span></a><a href="img/dwg/duct_list.jpg" target="_blank" rel="noopener"><img src="img/dwg/duct_list.jpg" alt="철덕트 자재 목록" loading="lazy"><span>철덕트 자재 목록</span></a><a href="img/dwg/panel_rio_fab_1.jpg" target="_blank" rel="noopener"><img src="img/dwg/panel_rio_fab_1.jpg" alt="외함 제작도" loading="lazy"><span>외함 제작도</span></a><a href="img/dwg/rio_bom_1.jpg" target="_blank" rel="noopener"><img src="img/dwg/rio_bom_1.jpg" alt="부품 리스트 (BOM)" loading="lazy"><span>부품 리스트 (BOM)</span></a></div>
+  <p style="font-size:13px;color:#93a4b4;margin-top:10px">실제 생성 도면 일부 · 고객사 정보는 비공개 처리 · 클릭하면 크게 보기</p>
+ </div>
  <div class="cust">
   <h3>Not off-the-shelf.<br>현장에 맞춰 진화하는 플랫폼.</h3>
   <ul><li>설비 · PLC 기종 · 상위 시스템에 맞춘 custom development</li><li>Simulation → Commissioning → Monitoring, 하나의 플랫폼으로</li><li>통계 · report · alert는 요청에 맞춰 확장</li></ul>
