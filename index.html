@@ -163,7 +163,7 @@ td:first-child{white-space:nowrap;color:var(--acc);font-weight:700;width:6.5em}
  <div class="pics">
   <figure><img src="img/c12.jpg" alt="제어반과 서버랙"><figcaption>제어반 · 서버랙 (F사, 2023)</figcaption></figure>
   <figure><img src="img/c06.jpg" alt="SMS 서버랙"><figcaption>SMS 서버랙 (S사, 2023)</figcaption></figure>
-  <figure><img src="img/c08.jpg" alt="소터 제어 PC 랙"><figcaption>소터 제어 PC (SL사, 2019)</figcaption></figure>
+  <figure><img src="img/c08.jpg" alt="소터 제어 PC 랙"><figcaption>소터 제어 PC (S사, 2019)</figcaption></figure>
   <figure><img src="img/c13.jpg" alt="서보 드라이브 배선"><figcaption>서보 드라이브 (F사, 2023)</figcaption></figure>
  </div>
 </div>
@@ -305,25 +305,25 @@ const cases=[
  ["img/c01.jpg","2023","S사 1센터 4층","틸트소터 증설 — 전기설계·PLC·시운전",["틸트소터","증설"]],
  ["img/c02.jpg","2020 ~ 2022","S사 2센터","틸트소터·주문출고 라인 제어",["틸트소터","출고"]],
  ["img/c05.jpg","2018","E사 틸트소터","틸트소터 전장·제어반·시운전",["틸트소터","제어반"]],
- ["img/c07.jpg","2019","SL사","방면소터 PLC (Beckhoff TwinCAT)",["방면소터","TwinCAT"]],
+ ["img/c07.jpg","2019","S사","방면소터 PLC (Beckhoff TwinCAT)",["방면소터","TwinCAT"]],
  ["img/c09.jpg","2018 ~ 2019","H사","소터·컨베어 전기도면과 소터 프로그램",["소터","컨베어"]],
- ["img/c10.jpg","2022","HY사","컨베어 설계·전기도면·프로그램",["컨베어","SMS"]],
- ["img/c11.jpg","2022","HY사 운영 화면","라인 모니터링·제어 화면",["모니터링","HMI"]],
+ ["img/c10.jpg","2022","H사","컨베어 설계·전기도면·프로그램",["컨베어","SMS"]],
+ ["img/c11.jpg","2022","H사 운영 화면","라인 모니터링·제어 화면",["모니터링","HMI"]],
  ["img/c14.jpg","2023","S사 1센터 4층 제어반","제어반 설계·제작·설치",["제어반"]],
 ];
 document.getElementById('caseGrid').innerHTML=cases.map(c=>`<article class="case"><img src="${esc(c[0])}" alt="${esc(c[2])} 현장 사진"><div class="t"><div class="y">${esc(c[1])}</div><h3>${esc(c[2])}</h3><p>${esc(c[3])}</p><div class="tags">${c[4].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></article>`).join('');
 const rows=[
- ["2026","CJ사","메자닌 컨베어 전기도면 설계"],
- ["2026","GS사","제어반 프로그램·비상정지 배선 개선"],
- ["2023 ~ 2026","HE사","검수라인 구축·이설 전기 작업, PLC 수정"],
- ["2025","BT사 · SX사","컨베어 전기도면·프로그램"],
+ ["2026","C사","메자닌 컨베어 전기도면 설계"],
+ ["2026","G사","제어반 프로그램·비상정지 배선 개선"],
+ ["2023 ~ 2026","H사","검수라인 구축·이설 전기 작업, PLC 수정"],
+ ["2025","B사 · S사","컨베어 전기도면·프로그램"],
  ["2024","S사 1센터 1층","오토스캐너 프로그램"],
  ["2024","L사","전기도면·프로그램"],
  ["2022","F사","소터·컨베어 전기도면·프로그램·설치"],
- ["2022","D사 · P사 · BJ사","물류 라인 전기도면·프로그램"],
- ["2022","HJ사","레이아웃·전기도면"],
- ["2020 ~ 2021","LT사 터미널","암소터(LS PLC)·트윈소터 제어"],
- ["2018","BG사 · PC사 · LP사","컨베어 제어·판넬 설계"],
+ ["2022","D사 · P사 · B사","물류 라인 전기도면·프로그램"],
+ ["2022","H사","레이아웃·전기도면"],
+ ["2020 ~ 2021","L사 터미널","암소터(LS PLC)·트윈소터 제어"],
+ ["2018","B사 · P사 · L사","컨베어 제어·판넬 설계"],
 ];
 document.getElementById('caseRows').innerHTML=rows.map(r=>`<tr><td>${esc(r[0])}</td><td><b>${esc(r[1])}</b></td><td>${esc(r[2])}</td></tr>`).join('');
 for(const tr of document.querySelectorAll('#caseRows tr')){['연도','현장','내용'].forEach((l,i)=>tr.cells[i].dataset.l=l)}
