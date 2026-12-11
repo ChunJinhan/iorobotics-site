@@ -12,11 +12,8 @@ const cases=[
  ["img/c02.jpg","2020 ~ 2022","S사 2센터","틸트소터 · 주문출고 라인 제어",["틸트소터","출고"]],
  ["img/c16.jpg","2025","B사 작업라인","작업라인 수동 조작 HMI · 제어 프로그램",["HMI","PLC"]],
  ["img/c18.jpg","2025","B사 제어반","운전 패널 · 제어반 전장",["제어반","전장"]],
- ["img/c17.jpg","2020","S사 슈트 모터 제어반","슈트 모터 MC · 과부하 계전기 결선",["제어반","결선"]],
  ["img/c19.jpg","2018","B사 물류센터","판넬 단자대 결선 · 선번 마킹",["결선","제어반"]],
  ["img/c07.jpg","2019","S사","방면소터 PLC (Beckhoff TwinCAT)",["방면소터","TwinCAT"]],
- ["img/c09.jpg","2018 ~ 2019","H사","소터 · 컨베어 전기도면과 소터 프로그램",["소터","컨베어"]],
- ["img/c10.jpg","2022","H사","컨베어 전기도면 · 프로그램",["컨베어","SMS"]],
 ];
 if(document.getElementById('caseGrid'))document.getElementById('caseGrid').innerHTML=cases.map(c=>`<article class="case"><img src="${esc(c[0])}" alt="${esc(c[2])} 현장 사진"><div class="t"><div class="y">${esc(c[1])}</div><h3>${esc(c[2])}</h3><p>${esc(c[3])}</p><div class="tags">${c[4].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></article>`).join('');
 const rows=[
