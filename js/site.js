@@ -12,8 +12,6 @@ const cases=[
  ["img/c07.jpg","2019","S사","방면소터 PLC (Beckhoff TwinCAT)",["방면소터","TwinCAT"]],
  ["img/c09.jpg","2018 ~ 2019","H사","소터·컨베어 전기도면과 소터 프로그램",["소터","컨베어"]],
  ["img/c10.jpg","2022","H사","컨베어 전기도면·프로그램",["컨베어","SMS"]],
- ["img/c11.jpg","2022","H사 운영 화면","라인 모니터링·제어 화면",["모니터링","HMI"]],
- ["img/c14.jpg","2023","S사 1센터 4층 제어반","제어반 설계·제작·설치",["제어반"]],
 ];
 if(document.getElementById('caseGrid'))document.getElementById('caseGrid').innerHTML=cases.map(c=>`<article class="case"><img src="${esc(c[0])}" alt="${esc(c[2])} 현장 사진"><div class="t"><div class="y">${esc(c[1])}</div><h3>${esc(c[2])}</h3><p>${esc(c[3])}</p><div class="tags">${c[4].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></article>`).join('');
 const rows=[
