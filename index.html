@@ -66,7 +66,7 @@ img{display:block;max-width:100%}
  <div class="in">
   <span class="eye">ELECTRICAL · CONTROL · SOFTWARE · MAINTENANCE · RETROFIT</span>
   <h1>From Electrical to Software,<br>One Partner.</h1>
-  <p>전장 설계, PLC, SMS·WCS, HMI. 물류 자동화의 모든 layer를 한 팀이 설계하고 commissioning부터 운영까지 end-to-end로 책임집니다.</p>
+  <p>전장 설계, PLC, Fieldbus, ECS·WCS, HMI. 물류 자동화의 모든 layer를 한 팀이 설계하고 commissioning부터 운영까지 end-to-end로 책임집니다.</p>
   <div class="lamps"><span class="lamp"><b></b>2015년 사업 개시</span><span class="lamp"><b></b>20여 개 물류 현장 수행</span><span class="lamp o"><b></b>Turn-key Engineering</span><span class="lamp o"><b></b>Maintenance · Retrofit</span></div>
   <div class="btns"><a class="btn p" href="#contact">프로젝트 문의</a><a class="btn g" href="#cases">시공 사례 보기</a></div>
  </div>
@@ -86,11 +86,11 @@ img{display:block;max-width:100%}
   <div class="biz"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="none" stroke="#2c5a7a" stroke-width="3"/><path d="M24 13v11l8 5" stroke="#e8572a" stroke-width="3.5" fill="none" stroke-linecap="round"/></svg>
    <h3>Maintenance · Retrofit</h3><ul><li>지원이 끊긴 설비의 PLC 분석 · 고도화</li><li>도면이 없는 라인의 전기도면 복원</li><li>절전 운전 · 간격 보정 등 성능 개선</li><li>보안 원격 진단 · 신속한 장애 대응</li></ul></div>
   <div class="biz"><svg viewBox="0 0 48 48"><rect x="4" y="30" width="40" height="6" rx="2" fill="#2c5a7a"/><rect x="8" y="20" width="10" height="8" rx="1.5" fill="#e8572a" transform="rotate(-14 13 24)"/><rect x="21" y="21" width="10" height="8" rx="1.5" fill="#7fa3bd"/><rect x="34" y="21" width="10" height="8" rx="1.5" fill="#7fa3bd"/><path d="M10 36v8M38 36v8" stroke="#2c5a7a" stroke-width="3"/></svg>
-   <h3>소터 제어</h3><ul><li>틸트소터 · 휠소터 · 방면소터 · 크로스벨트</li><li>정밀 트래킹·분기 로직, 서보 제어</li><li>스캐너 연동 · 리트래킹</li></ul></div>
+   <h3>소터 제어</h3><ul><li>틸트소터 · 휠소터 · 방면소터 · 크로스벨트</li><li>정밀 트래킹·분기 로직, 서보 제어</li><li>스캐너 연동 · 리트래킹</li><li>EtherCAT · CC-Link · Modbus Fieldbus 구성 · 분석</li></ul></div>
   <div class="biz"><svg viewBox="0 0 48 48"><rect x="8" y="4" width="32" height="40" rx="3" fill="none" stroke="#2c5a7a" stroke-width="3"/><path d="M14 12h20M14 18h20M14 24h12" stroke="#7fa3bd" stroke-width="3"/><circle cx="31" cy="34" r="5" fill="#e8572a"/></svg>
    <h3>전기설계 · 제어반</h3><ul><li>레이아웃 기반 덕트·케이블·I/O 자동 산출</li><li>회로도·판넬도·결선표 (AutoCAD Electrical)</li><li>제어반 제작 · 현장 배선 감리</li></ul></div>
   <div class="biz"><svg viewBox="0 0 48 48"><rect x="4" y="8" width="40" height="26" rx="3" fill="none" stroke="#2c5a7a" stroke-width="3"/><path d="M10 28l7-8 6 5 8-10 7 6" fill="none" stroke="#e8572a" stroke-width="3"/><path d="M18 40h12M24 34v6" stroke="#2c5a7a" stroke-width="3"/></svg>
-   <h3>SMS · WCS 소프트웨어</h3><ul><li>스캐너 이중화 판정 · 판독 이미지 보관</li><li>상위 시스템 API 연동 · 3D 모니터링</li><li>장애 원인과 조치 방법을 안내하는 화면</li></ul></div>
+   <h3>ECS · WCS · SMS</h3><ul><li>설비 제어(ECS) ↔ 창고 관리(WCS) ↔ 상위 WMS 인터페이스 설계</li><li>스캐너 이중화 판정 · 판독 이미지 보관</li><li>상위 시스템 API 연동 · 3D 모니터링</li><li>장애 원인과 조치 방법을 안내하는 화면</li></ul></div>
  </div>
 </div></section>
 
@@ -153,13 +153,14 @@ td:first-child{white-space:nowrap;color:var(--acc);font-weight:700;width:6.5em}
 <section class="band tech" id="tech"><div class="wrap tgrid">
  <div>
   <span class="eye">CORE ENGINEERING</span><h2>기술 역량</h2>
-  <p class="lead">Vendor-agnostic. 어떤 제조사의 설비든 소스 레벨에서 분석하고 재설계합니다.</p>
+  <p class="lead">Vendor-agnostic. 어떤 제조사의 설비든 PLC 소스와 Fieldbus 통신까지 분석하고 재설계합니다.</p>
   <div class="stack2">
    <div class="row"><b>PLC</b><span>Siemens, Beckhoff TwinCAT, LS, Mitsubishi — ST·펑션블록·래더</span></div>
    <div class="row"><b>HMI</b><span>Weintek 등 운영 화면 설계 — 장애 안내 · 수동운전</span></div>
    <div class="row"><b>스캐너</b><span>Datalogic · Keyence · Cognex · SICK 연동, 이중화 판정</span></div>
    <div class="row"><b>구동</b><span>서보(틸트소터 등), 인버터, 파워롤러(ZPA)</span></div>
-   <div class="row"><b>소프트웨어</b><span>SMS·WCS, 데이터베이스, 상위 API, 3D 모니터링</span></div>
+   <div class="row"><b>ECS · WCS</b><span>설비 제어·분류 로직, 상위 WMS/API 인터페이스, DB, 3D 모니터링</span></div>
+   <div class="row"><b>Fieldbus</b><span>EtherCAT · MELSEC CC-Link · Modbus RTU/TCP · SLMP · Beckhoff ADS — 통신 프레임 분석으로 장애 원인 추적</span></div>
    <div class="row"><b>전기설계</b><span>AutoCAD Electrical · 자체 개발 자동 산출 도구</span></div>
    <div class="row"><b>3D 설계</b><span>Inventor 자동화 — 레이아웃에서 3D 배치와 제작 부품까지</span></div>
   </div>
