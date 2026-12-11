@@ -4,15 +4,15 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const cases=[
  ["img/c05.jpg","2018","E사 틸트소터","틸트소터 전장 · 제어반 · 시운전",["틸트소터","제어반"]],
  ["img/c24.jpg","2022","S사 여주센터","틸트소터 라인 전장 · PLC · 시운전",["틸트소터","PLC"]],
+ ["img/c25.jpg","2023","S사 1센터 4층","틸트소터 증설 — 투입부 표시기 · PLC · 시운전",["틸트소터","증설"]],
  ["img/c20.jpg","2022","Y사 자동분류라인","제어반 · 운영 PC 랙 · 모니터링 프로그램",["제어반","SMS"]],
  ["img/c21.jpg","2023","P사 물류센터","제어반 · 서버 랙 · 라인 운영 화면",["제어반","SMS"]],
  ["img/c22.jpg","2023","P사 PLC I/O 판넬","I/O 모듈 · 선번 · 라벨링 — 유지보수를 위한 배선",["PLC","결선"]],
+ ["img/c26.jpg","2021","S사 1센터 솔레노이드 판넬","리모트 I/O · 릴레이 · 슈트별 라벨링",["Remote I/O","결선"]],
  ["img/c23.jpg","2022","S사 여주 MCC 판넬","MC · 과부하 계전기 · PLC 판넬 내부",["MCC","PLC"]],
- ["img/c01.jpg","2023","S사 1센터 4층","틸트소터 증설 — 전기설계 · PLC · 시운전",["틸트소터","증설"]],
+ ["img/c27.jpg","2023","S사 1센터 4층 판넬","현장 분산 판넬 · 차단기 · SMPS · I/O",["제어반","전장"]],
  ["img/c02.jpg","2020 ~ 2022","S사 2센터","틸트소터 · 주문출고 라인 제어",["틸트소터","출고"]],
  ["img/c16.jpg","2025","B사 작업라인","작업라인 수동 조작 HMI · 제어 프로그램",["HMI","PLC"]],
- ["img/c18.jpg","2025","B사 제어반","운전 패널 · 제어반 전장",["제어반","전장"]],
- ["img/c19.jpg","2018","B사 물류센터","판넬 단자대 결선 · 선번 마킹",["결선","제어반"]],
  ["img/c07.jpg","2019","S사","방면소터 PLC (Beckhoff TwinCAT)",["방면소터","TwinCAT"]],
 ];
 if(document.getElementById('caseGrid'))document.getElementById('caseGrid').innerHTML=cases.map(c=>`<article class="case"><img src="${esc(c[0])}" alt="${esc(c[2])} 현장 사진"><div class="t"><div class="y">${esc(c[1])}</div><h3>${esc(c[2])}</h3><p>${esc(c[3])}</p><div class="tags">${c[4].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></article>`).join('');
