@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -67,7 +67,7 @@ img{display:block;max-width:100%}
   <span class="eye">ELECTRICAL · CONTROL · SOFTWARE · MAINTENANCE · RETROFIT</span>
   <h1>From Electrical to Software,<br>One Partner.</h1>
   <p>전장 설계, PLC, Fieldbus, ECS·WCS, HMI. 물류 자동화의 모든 layer를 한 팀이 설계하고 commissioning부터 운영까지 end-to-end로 책임집니다.</p>
-  <div class="lamps"><span class="lamp"><b></b>2015년 사업 개시</span><span class="lamp"><b></b>20여 개 물류 현장 수행</span><span class="lamp o"><b></b>Turn-key Engineering</span><span class="lamp o"><b></b>Maintenance · Retrofit</span></div>
+  <div class="lamps"><span class="lamp"><b></b>2015년 사업 개시</span><span class="lamp"><b></b>20+ 물류 현장 · Multi-site 경험</span><span class="lamp o"><b></b>Turn-key Engineering</span><span class="lamp o"><b></b>Maintenance · Retrofit</span></div>
   <div class="btns"><a class="btn p" href="#contact">프로젝트 문의</a><a class="btn g" href="#cases">시공 사례 보기</a></div>
  </div>
 </section>
@@ -364,5 +364,33 @@ const b=document.getElementById('copy');
 b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('iorobo100@gmail.com');b.textContent='복사됨'}catch(e){b.textContent='직접 복사해 주세요'}setTimeout(()=>b.textContent='주소 복사',2000)});
 }
 </script>
+<style>
+/* DARK + GLOW */
+:root{--bg:#070b10;--bg2:#0c131b;--ink:#e9eef4;--sub:#9fb0c0;--line:#1d2a36;--glow:#3fb8ff;--glow2:#e8572a}
+body{background:radial-gradient(1200px 600px at 85% -10%,rgba(63,184,255,.10),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(232,87,42,.07),transparent 60%),var(--bg);background-attachment:fixed}
+.nav{background:rgba(7,11,16,.72)!important;border-bottom:1px solid rgba(63,184,255,.18)!important;box-shadow:0 1px 24px rgba(63,184,255,.08)}
+.logo i{box-shadow:0 0 0 4px rgba(232,87,42,.25),0 0 18px var(--glow2)!important}
+.band{position:relative}
+.band:not(.soft):not(.contact)::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,rgba(63,184,255,.45),transparent)}
+h2{background:linear-gradient(90deg,#ffffff 0%,#cfe9ff 55%,#7cc8ff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eye,.kick,.no,.en{text-shadow:0 0 14px currentColor}
+.hero h1{text-shadow:0 0 30px rgba(63,184,255,.35)}
+.biz,.tech,.feat{background:transparent!important}
+.biz{background:linear-gradient(180deg,rgba(20,32,44,.85),rgba(10,16,23,.85))!important;border:1px solid rgba(63,184,255,.16)!important;box-shadow:0 0 0 1px rgba(255,255,255,.02),0 10px 40px rgba(0,0,0,.35);transition:box-shadow .25s,border-color .25s,transform .25s}
+.biz:hover{border-color:rgba(63,184,255,.5)!important;box-shadow:0 0 28px rgba(63,184,255,.22),0 10px 40px rgba(0,0,0,.4);transform:translateY(-2px)}
+.case{background:#0c131b!important;border-color:rgba(63,184,255,.14)!important;transition:box-shadow .25s,border-color .25s}
+.case:hover{border-color:rgba(63,184,255,.45)!important;box-shadow:0 0 26px rgba(63,184,255,.18)}
+.tags span{background:rgba(63,184,255,.10)!important;color:#bfe3ff}
+.soft{background:transparent!important}
+.sv video,.sv img,.shw img{box-shadow:0 0 40px rgba(63,184,255,.16)}
+.cust{box-shadow:0 0 40px rgba(31,138,91,.18)}
+.prom div{border-left-color:var(--glow2)!important;box-shadow:-8px 0 20px -12px var(--glow2)}
+.btn.p,.nav .cta{box-shadow:0 0 22px rgba(232,87,42,.45)}
+.btn.p:hover,.nav .cta:hover{box-shadow:0 0 32px rgba(232,87,42,.7)}
+.contact{background:linear-gradient(180deg,#0b1219,#070b10)!important;border-top:1px solid rgba(63,184,255,.2)}
+.stack2 .row,.row{border-color:var(--line)!important}
+table th,table td{border-color:var(--line)!important}
+.lamp{border-color:rgba(63,184,255,.35)!important;box-shadow:0 0 16px rgba(63,184,255,.12)}
+</style>
 </body>
 </html>
