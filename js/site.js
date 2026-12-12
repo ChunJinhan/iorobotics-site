@@ -11,8 +11,8 @@ const cases=[
  ["img/c22.jpg","2023","P사 PLC I/O 판넬","I/O 모듈 · 선번 · 라벨링 — 유지보수를 위한 배선",["PLC","결선"]],
  ["img/c26.jpg","2021","S사 1센터 솔레노이드 판넬","리모트 I/O · 릴레이 · 슈트별 라벨링",["Remote I/O","결선"]],
  ["img/c23.jpg","2022","S사 여주 MCC 판넬","MC · 과부하 계전기 · PLC 판넬 내부",["MCC","PLC"]],
- ["img/c27.jpg","2023","S사 1센터 4층 판넬","현장 분산 판넬 · 차단기 · SMPS · I/O",["제어반","전장"]],
- ["img/c02.jpg","2020 ~ 2022","S사 2센터","틸트소터 · 주문출고 라인 제어",["틸트소터","출고"]],
+ ["img/c28.jpg","2019","H사 기흥센터 제어반","MCC · 인버터 · PLC 메인 판넬 — 틸트소터 · 컨베어",["제어반","MCC"]],
+ ["img/c29.jpg","2019","H사 기흥센터","틸트소터 · 컨베어 라인 PLC(TwinCAT) · 현장 제어함",["틸트소터","TwinCAT"]],
  ["img/c16.jpg","2025","B사 작업라인","작업라인 수동 조작 HMI · 제어 프로그램",["HMI","PLC"]],
  ["img/c07.jpg?v=2","2019","S사","방면소터 PLC (Beckhoff TwinCAT)",["방면소터","TwinCAT"]],
 ];
@@ -24,8 +24,8 @@ const casesEn={"img/c05.jpg":["Customer E · Tilt-tray sorter","Sorter electrica
 "img/c22.jpg":["Customer P · PLC I/O panel","I/O modules · wire numbers · labeling for maintenance",["PLC","Wiring"]],
 "img/c26.jpg":["Customer S · Solenoid panel","Remote I/O · relays · per-chute labeling",["Remote I/O","Wiring"]],
 "img/c23.jpg":["Customer S · Yeoju MCC panel","Contactors · overload relays · PLC panel interior",["MCC","PLC"]],
-"img/c27.jpg":["Customer S · Center 1, 4F panel","Field distribution panel · breakers · SMPS · I/O",["Panels","Electrical"]],
-"img/c02.jpg":["Customer S · Center 2","Tilt-tray sorter · order-outbound line control",["Tilt-tray","Outbound"]],
+"img/c28.jpg":["Customer H · Giheung center panel","MCC · inverters · PLC main panel for sorter and conveyors",["Panels","MCC"]],
+"img/c29.jpg":["Customer H · Giheung center","Tilt-tray sorter and conveyor PLC (TwinCAT) · field control boxes",["Tilt-tray","TwinCAT"]],
 "img/c16.jpg":["Customer B · Work line","Manual-operation HMI · control program",["HMI","PLC"]],
 "img/c07.jpg?v=2":["Customer S","Pop-up sorter PLC (Beckhoff TwinCAT)",["Pop-up sorter","TwinCAT"]]};
 if(EN)cases.forEach(c=>{const e=casesEn[c[0]];if(e){c[2]=e[0];c[3]=e[1];c[4]=e[2]}});
