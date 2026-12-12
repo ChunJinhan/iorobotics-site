@@ -14,7 +14,7 @@ const cases=[
  ["img/c27.jpg","2023","S사 1센터 4층 판넬","현장 분산 판넬 · 차단기 · SMPS · I/O",["제어반","전장"]],
  ["img/c02.jpg","2020 ~ 2022","S사 2센터","틸트소터 · 주문출고 라인 제어",["틸트소터","출고"]],
  ["img/c16.jpg","2025","B사 작업라인","작업라인 수동 조작 HMI · 제어 프로그램",["HMI","PLC"]],
- ["img/c07.jpg","2019","S사","방면소터 PLC (Beckhoff TwinCAT)",["방면소터","TwinCAT"]],
+ ["img/c07.jpg?v=2","2019","S사","방면소터 PLC (Beckhoff TwinCAT)",["방면소터","TwinCAT"]],
 ];
 const casesEn={"img/c05.jpg":["Customer E · Tilt-tray sorter","Sorter electrical · control panels · commissioning",["Tilt-tray","Panels"]],
 "img/c24.jpg":["Customer S · Yeoju center","Tilt-tray line electrical · PLC · commissioning",["Tilt-tray","PLC"]],
@@ -27,7 +27,7 @@ const casesEn={"img/c05.jpg":["Customer E · Tilt-tray sorter","Sorter electrica
 "img/c27.jpg":["Customer S · Center 1, 4F panel","Field distribution panel · breakers · SMPS · I/O",["Panels","Electrical"]],
 "img/c02.jpg":["Customer S · Center 2","Tilt-tray sorter · order-outbound line control",["Tilt-tray","Outbound"]],
 "img/c16.jpg":["Customer B · Work line","Manual-operation HMI · control program",["HMI","PLC"]],
-"img/c07.jpg":["Customer S","Pop-up sorter PLC (Beckhoff TwinCAT)",["Pop-up sorter","TwinCAT"]]};
+"img/c07.jpg?v=2":["Customer S","Pop-up sorter PLC (Beckhoff TwinCAT)",["Pop-up sorter","TwinCAT"]]};
 if(EN)cases.forEach(c=>{const e=casesEn[c[0]];if(e){c[2]=e[0];c[3]=e[1];c[4]=e[2]}});
 if(document.getElementById('caseGrid'))document.getElementById('caseGrid').innerHTML=cases.map(c=>`<article class="case"><img src="${esc(PX+c[0])}" alt="${esc(c[2])}${EN?' site photo':' 현장 사진'}"><div class="t"><div class="y">${esc(c[1])}</div><h3>${esc(c[2])}</h3><p>${esc(c[3])}</p><div class="tags">${c[4].map(t=>`<span>${esc(t)}</span>`).join('')}</div></div></article>`).join('');
 const rows=[
