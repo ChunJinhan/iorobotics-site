@@ -58,3 +58,7 @@ if(hi)addEventListener('scroll',()=>{hi.style.transform='translateY('+(scrollY*0
 const h=document.createElement('div');h.className='halo';document.body.appendChild(h);
 addEventListener('pointermove',e=>{h.style.transform=`translate(${e.clientX-300}px,${e.clientY-300}px)`},{passive:true});
 })();
+
+(function(){var h=document.querySelector('header.nav'),b=h&&h.querySelector('.mtog');if(!b)return;
+b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'메뉴 닫기':'메뉴 열기');});
+h.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded','false');});});})();
