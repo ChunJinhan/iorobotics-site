@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platform · IO ROBOTICS</title>
+<meta name="description" content="Digital twin, virtual commissioning, automatic electrical drawings">
+<meta name="claude:search" content="English website of a Korean logistics-automation controls company: electrical design, PLC, Fieldbus, ECS/WCS/SMS software, HMI and maintenance for tilt-tray, wheel and pop-up sorters and conveyors, with project photos, technology and contact.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="../css/site.css?v=7"><link rel="stylesheet" href="../css/fx.css?v=8">
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="logo" href="index.html"><i></i>IO ROBOTICS</a>
+<button class="mtog" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button><nav><a href="index.html">Home</a><a href="solutions.html">Solutions</a><a href="projects.html">Projects</a><a href="platform.html" class="on">Platform</a><a href="technology.html">Technology</a><a class="lang" href="../platform.html" hreflang="ko" lang="ko">한국어</a><a class="cta" href="#contact">Contact</a></nav></div></header>
+<section class="phead"><div class="wrap"><span class="eye">IN-HOUSE PLATFORM</span><h1>In-house platform</h1><p>From a single layout to a digital twin, virtual commissioning and electrical drawings — built by us and evolved for each site.</p></div></section>
+<section class="band soft" id="soft"><div class="wrap">
+ <span class="kick">IN-HOUSE PLATFORM · Digital Twin</span>
+ <h2>From one layout to a digital twin —<br>the line is finished before it goes live</h2>
+ <p class="lead">An engineering platform developed in-house by IO ROBOTICS. One layout becomes the single source of truth for the 3D site, cable routing, panels and PLC addresses, and we connect the real PLC to verify the whole line before going on site.</p>
+ <div class="sv">
+  <figure><video autoplay muted loop playsinline preload="metadata" poster="../img/sim8.jpg?v=2" aria-label="3D box-flow simulation with PLC addresses on every sensor and motor"><source src="../img/sim8.webm?v=2" type="video/webm"><source src="../img/sim8.mp4?v=2" type="video/mp4"></video>
+   <figcaption>Simulation of a real fulfillment-center line — colored by sort destination, real-time speed</figcaption></figure>
+  <div>
+   <h3>Sensor-level PLC Mapping</h3>
+   <p style="margin:0;color:#b9c6d2">Every sensor and motor is mapped to its real I/O address. Signals are verified along the actual box flow, and in operation a fault point is pinned down by a single address.</p>
+   <div class="legend"><span><b>M1</b> Motor · output (Y) address</span><span><i>B1</i> Sensor · input (X) address</span><span>Number = sort destination</span></div>
+  </div>
+ </div>
+ 
+<div class="shw">
+  <figure><a href="../img/prog/s_estop.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_estop.jpg" alt="Selecting an emergency stop shows its tag, I/O address and cable"></a><figcaption>E-stop PB1 selected — address X1147 with its cable and route (customer details hidden)</figcaption></figure>
+  <div><span class="no">MAINTENANCE VIEW</span><h3>Every sensor and e-stop, straight to its I/O address</h3>
+   <p>Every sensor and emergency stop on site carries its PLC I/O address. Select one and its tag, address, cable, route and length appear at once.</p>
+   <ul><li>Pin down a fault by address, e.g. B1 X1105 · PB1 X1147</li><li>See the replacement cable type and length right away</li><li>Night-shift operators find the fault location without drawings</li></ul></div>
+ </div>
+  <div class="shw r">
+  <figure><a href="../img/prog/s_sitetree.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_sitetree.jpg" alt="Hierarchy tree with lines under each center and an Open 3D button"></a><figcaption>Center → line → equipment hierarchy (customer details hidden)</figcaption></figure>
+  <div><span class="no">01 · DIGITAL TWIN</span><h3>Pick a center, open the 3D site</h3>
+   <p>Choose a line and its digital twin opens exactly as laid out. A floor-and-line hierarchy lets you navigate even large centers from one screen.</p>
+   <ul><li>Conveyor · duct · panel · sensor · cable — one hierarchy</li><li>Select in the tree → the 3D view focuses on it</li></ul></div>
+ </div>
+ <div class="shw">
+  <figure><a href="../img/prog/s_stats.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_stats.jpg" alt="Simulation result table — throughput, jams and box count per conveyor"></a><figcaption>Throughput, blocked time and blockage rate per conveyor</figcaption></figure>
+  <div><span class="no">02 · THROUGHPUT ANALYTICS</span><h3>Bottlenecks from data, not guesswork</h3>
+   <p>Vary box mix, induction gap, destinations and speed per scenario, and throughput, blockage and barcode reads are tallied in real time.</p>
+   <ul><li>Throughput and blockage rate per conveyor</li><li>Bottlenecks visualized instantly in 3D</li><li>CSV report export</li></ul></div>
+ </div>
+ <div class="shw r">
+  <figure><div class="pair"><a href="../img/prog/s_plc.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_plc.jpg" alt="PLC selection — GX Simulator2, Mitsubishi SLMP, Beckhoff ADS, virtual PLC"></a><a href="../img/prog/s_plclink.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_plclink.jpg" alt="PLC connected — the PLC drives the 3D box flow"></a></div><figcaption>PLC connection settings, and the connected PLC driving the 3D line</figcaption></figure>
+  <div><span class="no">03 · VIRTUAL COMMISSIONING</span><h3>The real PLC drives the 3D line</h3>
+   <p>3D sensors feed PLC inputs and PLC outputs drive 3D motors. This is virtual commissioning: the PLC logic is verified end to end in the office before going on site.</p>
+   <ul><li>GX Works2 simulator · Mitsubishi SLMP · Beckhoff ADS</li><li>Host-system emulation down to BCR telegrams and destination replies</li><li>Shorter on-site commissioning</li></ul></div>
+ </div>
+ <div class="shw">
+  <figure><div class="pair"><a href="../img/prog/s_cabletree.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_cabletree.jpg" alt="Selecting a motor cable in the cable tree highlights its 3D route"></a><a href="../img/prog/s_cable.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_cable.jpg" alt="Cable route highlighted from the main panel to a conveyor motor"></a></div><figcaption>Select a cable in the hierarchy and its route from panel to device lights up</figcaption></figure>
+  <div><span class="no">04 · CABLE ROUTING</span><h3>One click, the whole cable route</h3>
+   <p>Cables are organized in a hierarchy by type. Select one and its actual route — panel terminal → duct → flexible conduit → device — is highlighted.</p>
+   <ul><li>Cable type, order length and route length calculated automatically</li><li>FROM/TO and purpose (power · comms · e-stop) tracked</li><li>Used directly for installation and troubleshooting</li></ul></div>
+ </div>
+ <div class="shw r">
+  <figure><div class="pair"><a href="../img/prog/s_panel.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_panel.jpg" alt="Control panel interior in 3D — breakers, inverters, terminals"></a><a href="../img/prog/s_wire.jpg" target="_blank" rel="noopener"><img src="../img/prog/s_wire.jpg" alt="Selecting a wire inside the panel lights up its path"></a></div><figcaption>3D panel layout and the path of a selected wire</figcaption></figure>
+  <div><span class="no">05 · PANEL ENGINEERING</span><h3>Intuitive Panel Design</h3>
+   <p>Place breakers, inverters, terminals and ducts in 3D and finish with auto-arrange. Select a wire to see its from-to, path and circuit meaning at a glance.</p>
+   <ul><li>Wire list with number, gauge, color and terminals generated automatically</li><li>Wire lengths inside the panel calculated</li><li>Linked to schematics and wiring lists as one dataset</li></ul></div>
+ </div>
+
+ <div class="agen"><span class="no">06 · AUTO DRAWING GENERATOR</span><h3>Automatic electrical drawings</h3>
+  <p>We generate electrical drawings automatically. From one layout, a full drawing set with title blocks — one-line diagram, wiring, cable harness, duct and fabrication drawings — is produced with consistent rules and numbering.</p>
+  <div class="drow"><div class="dthumbs"><figure><img src="../img/dwg/owd.jpg?v=4" alt="1 Wire Diagram" loading="lazy" title="1 Wire Diagram"></figure><figure><img src="../img/dwg/owd_2.jpg?v=4" alt="1 Wire Diagram" loading="lazy" title="1 Wire Diagram"></figure><figure><img src="../img/dwg/owd_3.jpg?v=4" alt="1 Wire Diagram" loading="lazy" title="1 Wire Diagram"></figure></div><div class="dtxt"><span class="en">1 Wire Diagram</span><h4>One-line diagram</h4><ul><li>From the incoming supply to breakers, inverters, motors and SMPS on one sheet</li><li>Loads, cable sizes and protection filled in automatically</li></ul></div></div><div class="drow"><div class="dthumbs"><figure><img src="../img/dwg/pwr_main.jpg?v=4" alt="Power circuit" loading="lazy" title="Power circuit"></figure><figure><img src="../img/dwg/pwr_motor_1.jpg?v=4" alt="Motor power circuit" loading="lazy" title="Motor power circuit"></figure><figure><img src="../img/dwg/mc_control_1.jpg?v=4" alt="Motor control circuit" loading="lazy" title="Motor control circuit"></figure><figure><img src="../img/dwg/ems_safety.jpg?v=4" alt="E-stop safety circuit" loading="lazy" title="E-stop safety circuit"></figure><figure><img src="../img/dwg/rio_cclink.jpg?v=4" alt="CC-Link Remote I/O" loading="lazy" title="CC-Link Remote I/O"></figure><figure><img src="../img/dwg/rio_in_x1320.jpg?v=4" alt="Input circuit" loading="lazy" title="Input circuit"></figure></div><div class="dtxt"><span class="en">Schematic</span><h4>Schematics</h4><ul><li>Power, motor power, contactor control and e-stop safety circuits</li><li>CC-Link remote I/O and I/O circuits — addresses assigned automatically</li><li>Cross-references between pages and automatic device tags</li></ul></div></div><div class="drow"><div class="dthumbs"><figure><img src="../img/dwg/rio_tbcable_1.jpg?v=4" alt="Terminal cable wiring" loading="lazy" title="Terminal cable wiring"></figure></div><div class="dtxt"><span class="en">Terminal · Cable Wiring</span><h4>Terminal and cable wiring</h4><ul><li>Each terminal number matched one-to-one with a cable core</li><li>In the order used for site wiring and inspection</li></ul></div></div><div class="drow"><div class="dthumbs"><figure><img src="../img/dwg/harness_rio_1.jpg?v=4" alt="Panel feeder harness" loading="lazy" title="Panel feeder harness"></figure><figure><img src="../img/dwg/harness_f_awg243c_2m.jpg?v=4" alt="Field cable bundle" loading="lazy" title="Field cable bundle"></figure></div><div class="dtxt"><span class="en">Cable Harness</span><h4>Cable harness</h4><ul><li>Build instructions down to length, size, terminals and labels</li><li>Quantities and cut lists per bundle</li></ul></div></div><div class="drow"><div class="dthumbs"><figure><img src="../img/dwg/duct_plan.jpg?v=4" alt="Duct overview" loading="lazy" title="Duct overview"></figure><figure><img src="../img/dwg/duct_bend.jpg?v=4" alt="Bend assembly" loading="lazy" title="Bend assembly"></figure><figure><img src="../img/dwg/duct_list.jpg?v=4" alt="Material list" loading="lazy" title="Material list"></figure></div><div class="dtxt"><span class="en">Cable Duct</span><h4>Steel cable duct</h4><ul><li>Duct routes and pieces split automatically from the layout</li><li>Bend assemblies, material lists and cutting plans for 3 m lengths</li></ul></div></div><div class="drow"><div class="dthumbs"><a class="z" href="../img/dwg/emsbox_l.jpg?v=4" target="_blank" rel="noopener"><img src="../img/dwg/emsbox.jpg?v=4" alt="E-stop box assembly" loading="lazy" title="E-stop box assembly"></a><a class="z" href="../img/dwg/opbox_l.jpg?v=4" target="_blank" rel="noopener"><img src="../img/dwg/opbox.jpg?v=4" alt="Operator box machining" loading="lazy" title="Operator box machining"></a><a class="z" href="../img/dwg/tb_bracket_l.jpg?v=4" target="_blank" rel="noopener"><img src="../img/dwg/tb_bracket.jpg?v=4" alt="TB bracket mounting" loading="lazy" title="TB bracket mounting"></a></div><div class="dtxt"><span class="en">Fabrication</span><h4>Fabrication drawings</h4><ul><li>Dimensions, machining and parts lists for fabrication</li><li>Field boxes and brackets ordered straight from the drawing (click to enlarge)</li></ul></div></div>
+  <p style="font-size:13px;color:#93a4b4;margin-top:10px">Excerpts from real generated drawings · customer details hidden</p>
+ </div>
+ <div class="cust">
+  <h3>Not off-the-shelf.<br>A platform that evolves with each site.</h3>
+  <ul><li>Custom development for your equipment, PLC brand and host system</li><li>Simulation → commissioning → monitoring on one platform</li><li>Statistics, reports and alerts extended on request</li></ul>
+ </div>
+
+</div>
+</section><section class="band contact" id="contact"><div class="wrap">
+ <div><span class="eye">CONTACT</span><h2>Get in touch</h2><p>New-line electrical and controls, upgrades of existing equipment, fault diagnosis. Tell us about your site and we will visit to review it in person.</p></div>
+ <div class="mail"><a href="mailto:iorobo100@gmail.com">iorobo100@gmail.com</a><button id="copy" type="button">Copy email</button><p class="addr"><b>OFFICE</b>#3708, Bldg. C, Dongil Techno Town, 40 Simin-daero 365beon-gil, Dongan-gu, Anyang-si, Gyeonggi-do, Korea <a href="https://www.google.com/maps/search/?api=1&query=40+Simin-daero+365beon-gil+Anyang" target="_blank" rel="noopener">View map ↗</a></p></div>
+</div></section>
+<footer><div class="wrap"><span>IO ROBOTICS Co., Ltd. · <a href="../profile/" style="color:#7cc3ff">Company profile (Korean)</a></span><span>Logistics automation · Electrical · Controls · Software</span><span>#3708, Bldg. C, Dongil Techno Town, 40 Simin-daero 365beon-gil, Dongan-gu, Anyang-si, Gyeonggi-do, Korea</span></div></footer>
+<script src="../js/site.js?v=12"></script>
+</body>
+</html>
